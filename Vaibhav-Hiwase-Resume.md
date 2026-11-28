@@ -32,7 +32,7 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 **[Innovecture](https://www.innovect.com/)** (Client: **[Aptia Group](https://www.aptia-group.com/)**) · Remote, India · December 2025 – Present
 
 - Built and own a production benefits assistant on **Agent Studio** and **AIP Logic**, replacing manual lookups with deterministic (canned) **Ontology** answers for plans, coverage, dependents and ID cards, and **RAG** for non-deterministic questions.
-- Implemented **guardrails** in **AIP Logic** that escalate legal, medical, tax and financial advice requests to human agents, and validate every answer against the employee's plan data before it is sent.
+- Implemented **response guardrails** in **Agent Studio** and **AIP Logic** that escalate legal, medical, tax and financial advice requests to human agents, and validate every answer against the employee's plan data before it is sent.
 - Built **AIP Evals** regression suites using **LLM-as-a-judge** to score AIP Logic and Agent Studio outputs on hallucination, boundary respect, completeness and helpfulness, keeping every suite above 90% before release.
 - Calibrated the judges against domain experts with **critique shadowing** (Hamel Husain's method) to ~90% agreement, using test cases designed across user, persona, feature and query complexity.
 - Developed dependent eligibility and life event verification (**DEV/LEV**) entirely in **Automate**: LLM checks flag missing details, name mismatches and failed rules in uploaded documents and send unclear cases to a manual review process.
