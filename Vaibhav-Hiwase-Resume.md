@@ -31,50 +31,14 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 ### Lead AI/ML Engineer — Palantir Foundry & AIP
 **[Innovecture](https://www.innovect.com/)** (Client: **[Aptia Group](https://www.aptia-group.com/)**) · Remote, India · December 2025 – Present
 
-Lead the design, development, and production delivery of enterprise AI solutions on Palantir Foundry and AIP. Own technical architecture, implementation, platform operations, release engineering, and production reliability.
-
-#### AIP Copilot — Employee Benefits AI Assistant
-
-- Architected and built an enterprise AI assistant using **AIP Agent Studio, AIP Logic, Python Foundry Functions, and Foundry Ontology**.
-- Designed a hybrid architecture that combines structured Ontology queries with RAG over employer-specific benefit documents.
-- Built an intent-routing layer in AIP Logic to classify employee questions and direct them to the appropriate workflows.
-- Developed deterministic workflows using Python Foundry Functions to retrieve participant, enrollment, dependent, and plan information directly from the Ontology.
-- Built agentic workflows in AIP Agent Studio to handle complex questions requiring multiple data sources, document retrieval, and contextual reasoning.
-- Implemented semantic vector search to retrieve relevant passages from benefit documents and combine them with structured plan data.
-- Added streaming responses and source citations so employees can trace answers to their supporting documents.
-- Implemented source-priority rules and response-grounding controls to keep answers aligned with authoritative benefit information.
-
-#### AI Evaluation & Responsible AI
-
-- Built **15+ AIP evaluation suites covering 800+ regression questions** to test classification, retrieval, answer accuracy, completeness, and safety.
-- Developed LLM-as-a-Judge workflows using Claude models to evaluate response quality, factual grounding, and policy adherence.
-- Established a **90% minimum evaluation quality threshold** as part of the release validation process.
-- Introduced binary evaluation criteria to make automated assessments more consistent and actionable.
-- Implemented parallel safety validators for legal, medical, tax, and financial-advice scenarios, with restricted requests routed to human support.
-- Built embedding-based evaluation workflows to map test questions to relevant document pages and improve retrieval debugging.
-- Developed an internal evaluation application that enables business stakeholders to submit test questions, run evaluations, and review results without engineering support.
-- Integrated regression evaluations into the release process to identify quality issues before production deployment.
-
-#### Dependent Eligibility Verification — Document Intelligence
-
-- Built an automated document verification solution supporting **20 document types and 16 validation checks**.
-- Developed document-processing workflows to extract information, validate submitted details, and determine dependent eligibility.
-- Implemented validation rules to identify missing information, inconsistent details, name mismatches, and failed eligibility conditions.
-- Generated structured verification results with clear pass/fail outcomes and explanations for failed checks.
-- Designed human-in-the-loop workflows to route unsuccessful or inconclusive cases for manual review.
-- Reduced document verification processing time to approximately **one minute per case**, improving operational efficiency and auditability.
-- Implemented event-driven integrations to exchange verification outcomes with downstream systems.
-
-#### Palantir Foundry — Platform Engineering & Administration
-
-- Serve as a **Palantir Foundry Platform Administrator**, owning platform operations, application deployments, environment governance, and production support.
-- Manage application delivery across Development, UAT, Staging, Production, and Internal Production environments.
-- Develop and maintain Foundry data pipelines, datasets, Ontology integrations, and reusable deployment workflows.
-- Own release execution, from data modelling and pipeline development to incremental ingestion, packaging, deployment validation, and environment promotion.
-- Built automated monitoring and alerts for failed builds, data synchronization, and search-indexing operations.
-- Developed an Environment Health Check application to compare configurations and validate consistency across four environments.
-- Automated **158 validation tests across 36 resource types**, replacing manual pre-release checks with one-click HTML reports.
-- Provide L3 production support, resolving application failures, data issues, integration problems, and deployment-related incidents.
+- Built and own a production benefits assistant on **Agent Studio** and **AIP Logic**, replacing manual lookups with deterministic (canned) **Ontology** answers for plans, coverage, dependents and ID cards, and **RAG** for non-deterministic questions.
+- Implemented **guardrails** in **AIP Logic** that escalate legal, medical, tax and financial advice requests to human agents, and validate every answer against the employee's plan data before it is sent.
+- Built **AIP Evals** regression suites using **LLM-as-a-judge** to score AIP Logic and Agent Studio outputs on hallucination, boundary respect, completeness and helpfulness, keeping every suite above 90% before release.
+- Calibrated the judges against domain experts with **critique shadowing** (Hamel Husain's method) to ~90% agreement, using test cases designed across user, persona, feature and query complexity.
+- Developed dependent eligibility and life event verification (**DEV/LEV**) entirely in **Automate**: LLM checks flag missing details, name mismatches and failed rules in uploaded documents and send unclear cases to a manual review process.
+- Built **Workshop modules** and **dashboards** with **business KPIs** on live assistant and DEV/LEV data (usage, issues, acceptance rate, thumbs-up/down feedback, failed checks), used in sprints to fix LLM logic gaps and prioritise features.
+- Designed the **Ontology** data model for both products and rebuilt Salesforce, Postgres, Pendo and S3 feeds as **incremental Python pipelines**.
+- As **Platform Admin**, own end-to-end releases and **L3 support**, packaging pipelines as **Foundry Marketplace** products for one-click installs. Built a one-click **environment health check** that replaced hours of manual pre-release checks.
 
 ### Technical Lead — ML & AI
 **[TechnoMile](https://technomile.com/)** · Remote, India · Sept 2023 – Nov 2025
