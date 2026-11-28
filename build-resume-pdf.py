@@ -111,6 +111,9 @@ for raw in src.split("\n"):
                 '<div class="rolehead edu"><span class="eduline">%s</span>'
                 '<span class="dates">%s</span></div>' % (inline(left), html.escape(dates or ""))
             )
+        elif re.fullmatch(r"\*[^*].*[^*]\*", text):
+            # A line wrapped in single asterisks is a one-line company description.
+            body.append(f'<p class="companydesc">{inline(text[1:-1])}</p>')
         elif re.fullmatch(r"\*\*.+\*\*", text):
             body.append(f'<p class="projname">{inline(text)}</p>')
         else:
@@ -183,6 +186,10 @@ p.projname {
 }
 p.projname strong { color: #202124; font-weight: 700; }
 p.para { margin: 0 0 5px 0; color: #3c4043; }
+p.companydesc {
+  margin: -1px 0 4px 0; font-size: 8.5pt; font-style: italic; color: #5f6368;
+  page-break-after: avoid; break-after: avoid;
+}
 
 ul { margin: 0 0 1px 0; padding-left: 14px; }
 li {

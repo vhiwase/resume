@@ -2,7 +2,7 @@
 
 Lead Palantir Foundry & AIP Engineer — Ontology, Pipelines, AIP Agents, RAG/OAG
 
-Nagpur, India · Open to relocation to Abu Dhabi, UAE · [(+91) 8999382164](tel:+918999382164) · [hiwase.vaibhav@gmail.com](mailto:hiwase.vaibhav@gmail.com) · [linkedin.com/in/vaibhav-hiwase](https://www.linkedin.com/in/vaibhav-hiwase)
+Nagpur, India · Open to relocation · [(+91) 8999382164](tel:+918999382164) · [hiwase.vaibhav@gmail.com](mailto:hiwase.vaibhav@gmail.com) · [linkedin.com/in/vaibhav-hiwase](https://www.linkedin.com/in/vaibhav-hiwase)
 
 ---
 
@@ -31,6 +31,8 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 ### Lead AI/ML Engineer — Palantir Foundry & AIP
 **[Innovecture](https://www.innovect.com/)** (Client: **[Aptia Group](https://www.aptia-group.com/)**) · Remote, India · December 2025 – Present
 
+*Global IT consulting and AI services firm; client Aptia Group is a US and UK benefits and pensions administrator.*
+
 - Built and own a production benefits assistant on **Agent Studio** and **AIP Logic**, replacing manual lookups with deterministic (canned) **Ontology** answers for plans, coverage, dependents and ID cards, and **RAG** for non-deterministic questions.
 - Implemented **response guardrails** in **Agent Studio** and **AIP Logic** that escalate legal, medical, tax and financial advice requests to human agents, and validate every answer against the employee's plan data before it is sent.
 - Built **AIP Evals** regression suites using **LLM-as-a-judge** to score AIP Logic and Agent Studio outputs on hallucination, boundary respect, completeness and helpfulness, keeping every suite above 90% before release.
@@ -43,6 +45,8 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 ### Technical Lead — ML & AI
 **[TechnoMile](https://technomile.com/)** · Remote, India · Sept 2023 – Nov 2025
 
+*SaaS company building an AI-native CRM, contract management and compliance platform for US government contractors.*
+
 - Built the LLM extraction engine for TechnoMile's **Contract Lifecycle Management** and **Pre-Award** products (**OpenAI, Claude, Llama**), raising CLIN accuracy on federal contracts from **58% to 90%** across 7 contract domains.
 - Shipped contract question-answering with **RAG**, chunking and embedding documents into a **FAISS/Chroma** vector store so answers are grounded in retrieved text rather than model memory.
 - Built Pre-Award **Copilot** features that extract clauses, deliverables and risk indicators from government solicitations, plus **Model Context Protocol (MCP)** agents that answer plain-language questions from internal APIs and databases.
@@ -52,6 +56,8 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 ### Senior Consultant
 **[Celebal Technologies](https://celebaltech.com/)** · Remote, India · Sept 2021 – Aug 2023
 
+*Data engineering, AI and cloud consulting firm serving enterprise clients.*
+
 - Led payslip forgery detection for a payroll client (**85.23%** accuracy) with **Azure Form Recognizer** and tamper checks.
 - Built key-information extraction for KYC documents and receipts at **94%+** accuracy, and payslip classification and blur detection models on **Azure Custom Vision** at **90.87%** and **95.72%** accuracy.
 - Architected a secure serving platform on **Redis, AKS, Docker, Azure API Management, Key Vault and OAuth 2.0**, with queue workers autoscaled by **KEDA**, cutting processing time **10x**.
@@ -60,6 +66,8 @@ Palantir Foundry & AIP engineer with 8+ years in data and AI engineering. As Lea
 
 ### Machine Learning Engineer
 **[Konverge.AI](https://konverge.ai/)** · India · Aug 2018 – Aug 2021
+
+*AI and data engineering consulting firm building custom AI solutions for enterprises.*
 
 - Led a team of **10** on solution architecture and work breakdown for Smart Content Extraction.
 - Built data ingestion APIs with **Airbyte** connectors for the WEAV Core libraries.
